@@ -1,30 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://maxtemat.github.io/script-consulting/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://maxtemat.github.io/script-consulting/images/logo-script-consulting-512.png</image:loc>
       <image:title>Logo Script Consulting</image:title>
-      <image:caption>Logo carré de Script Consulting, consultant IT Odoo à Douala</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://maxtemat.github.io/script-consulting/images/logo-entreprise.png</image:loc>
-      <image:title>Logo Script Consulting</image:title>
-      <image:caption>Logo officiel de Script Consulting, consultant IT Odoo à Douala</image:caption>
+      <image:title>Logo officiel de Script Consulting</image:title>
     </image:image>
     <image:image>
       <image:loc>https://maxtemat.github.io/script-consulting/images/logo-entreprise-horizontal.png</image:loc>
       <image:title>Logo horizontal Script Consulting</image:title>
-      <image:caption>Logo horizontal de Script Consulting avec le slogan Transcendons les limites avec le Script</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://maxtemat.github.io/script-consulting/images/logo-entreprise-slogan.png</image:loc>
       <image:title>Logo Script Consulting avec slogan</image:title>
-      <image:caption>Logo Script Consulting accompagné du slogan de l'entreprise</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://maxtemat.github.io/script-consulting/images/banniere-script-consulting.jpg</image:loc>
@@ -45,6 +40,102 @@
     <image:image>
       <image:loc>https://maxtemat.github.io/script-consulting/images/services.jpg</image:loc>
       <image:title>Domaines couverts par Odoo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/decision-managers.jpg</image:loc>
+      <image:title>Tableau de bord pour managers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/avant-apres-odoo.jpg</image:loc>
+      <image:title>Pilotage à vue ou en direct avec Odoo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/magasin-et-site-un-seul-stock.jpg</image:loc>
+      <image:title>Boutique locale et en ligne, un seul stock</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/direction-maxwell-tematio.jpg</image:loc>
+      <image:title>Maxwell Tematio, directeur de Script Consulting</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-ventes-crm.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/decision-managers.jpg</image:loc>
+      <image:title>Ventes &amp; CRM avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-achats-stock.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/avant-apres-odoo.jpg</image:loc>
+      <image:title>Achats &amp; stock avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-comptabilite-facturation.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/services.jpg</image:loc>
+      <image:title>Comptabilité &amp; facturation avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-rh-employes.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/decision-managers.jpg</image:loc>
+      <image:title>RH &amp; employés avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-fabrication-projets.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/services.jpg</image:loc>
+      <image:title>Fabrication &amp; projets avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-ecommerce-boutiques.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/magasin-et-site-un-seul-stock.jpg</image:loc>
+      <image:title>E-commerce &amp; boutiques avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/modules-odoo-sur-mesure.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/banniere-script-consulting.jpg</image:loc>
+      <image:title>Modules sur mesure avec Odoo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maxtemat.github.io/script-consulting/odoo-formation-support-migration.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://maxtemat.github.io/script-consulting/images/services.jpg</image:loc>
+      <image:title>Formation, support &amp; migration avec Odoo</image:title>
     </image:image>
   </url>
 </urlset>
